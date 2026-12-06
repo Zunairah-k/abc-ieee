@@ -1,0 +1,8 @@
+{
+  "detector": "D4 single-turn behavioral-feature proxy",
+  "seed": 42,
+  "n_features": 10,
+  "model": "StandardScaler + LogisticRegression(balanced)",
+  "latency_batch_size": 1,
+  "ram_rss_delta_mb_during_fit": 0.8
+}
