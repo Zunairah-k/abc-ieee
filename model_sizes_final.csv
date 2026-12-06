@@ -1,0 +1,5 @@
+model,size_mb
+cross-encoder/nli-deberta-v3-small,578.7
+protectai/deberta-v3-base-prompt-injection,748.8
+protectai/deberta-v3-base-prompt-injection-v2,748.8
+sentence-transformers/all-MiniLM-L6-v2,91.6

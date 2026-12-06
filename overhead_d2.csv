@@ -1,0 +1,3 @@
+baseline_mb,detector,peak_ram_mb,overhead_vs_baseline_mb,wall_seconds,status
+192.253952,D2_v1,1513.730048,1321.4760959999999,137.8,ok
+192.253952,D2b_v2,1507.602432,1315.3484799999999,214.2,ok
